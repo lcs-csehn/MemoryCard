@@ -61,8 +61,6 @@ struct CardView: View {
                 .buttonStyle(.bordered)
                 .disabled(!card.isFaceUp || card.isMatched)
             }
-
-
         }
         .padding()
     }
